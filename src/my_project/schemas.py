@@ -17,3 +17,14 @@ class UserCreate(BaseModel):
 class UserResponse(BaseModel):
     name: str
     email: str
+
+
+class ArticleCreate(BaseModel):
+    title: str
+    content: str
+
+
+class ArticleResponse(BaseModel):
+    id: int
+    title: str
+    content: str
